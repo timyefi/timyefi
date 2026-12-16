@@ -4,6 +4,8 @@
 
 ### 最新文章
 
+- [投研 Skill 的验收清单：先看它敢不敢说「数据不足」](https://timyefi.github.io/posts/skill-acceptance-checklist.html)　<sub>2026-12-17 · 理念与方法论</sub>
+- [AI 投研家园：把投研 Skill 做成一个可对话的入口](https://timyefi.github.io/posts/aihome-conversational-research-workspace.html)　<sub>2026-12-17 · 理念与方法论</sub>
 - [暴露度不能只看行业标签](https://timyefi.github.io/posts/exposure-beyond-sector-labels.html)　<sub>2026-09-28 · 理念与方法论</sub>
 - [先问抵押品，再问借款人](https://timyefi.github.io/posts/collateral-before-borrower.html)　<sub>2026-09-26 · 理念与方法论</sub>
 - [金融 Agent 的验收标准要写进设计文档](https://timyefi.github.io/posts/agent-acceptance-in-design.html)　<sub>2026-09-24 · 理念与方法论</sub>
