@@ -1,6 +1,6 @@
 <a href="https://timyefi.github.io/"><picture><source media="(min-width: 660px)" srcset="https://timyefi.github.io/assets/hero-wide.svg?v=137a4e6d"><img src="https://timyefi.github.io/assets/hero-tall.svg?v=a1aa2f4a" width="100%" alt="研究工程笔记 · 把研究能力做成能跑的工程件"></picture></a>
 
-> <sub>研究工程 · AI 工作流 · 本机优先　|　文章在 [写作站](https://timyefi.github.io/)　|　订阅 [RSS](https://timyefi.github.io/feed.xml)　|　随笔在 [blog](https://github.com/timyefi/blog)　|　公众号 [AI 投研家园](https://timyefi.github.io/wechat.html)</sub>
+> <sub>研究工程 · AI 工作流 · 本机优先　|　文章在 [写作站](https://timyefi.github.io/)　|　订阅 [RSS](https://timyefi.github.io/feed.xml)　|　随笔在 [blog](https://github.com/timyefi/blog)　|　AI 投研家园：[网站](https://ai.researches.cn) · [公众号](https://timyefi.github.io/wechat.html)</sub>
 
 ### 最新文章
 
@@ -64,7 +64,7 @@
 
 <p><a href="https://timyefi.github.io/wechat.html"><img src="https://timyefi.github.io/assets/wechat-qr.png" width="120" alt="AI 投研家园 公众号二维码"></a></p>
 
-**公众号「AI 投研家园」**：AI 投研方法论与实践记录，署名「国投证券叶青大模型观点」。微信搜索「AI 投研家园」关注，或扫码查看 [公众号入口](https://timyefi.github.io/wechat.html)。最新一篇：[《国投证券叶青大模型观点：大模型距离现实世界尚有距离》](https://mp.weixin.qq.com/s/1QY1ifW9mJA8NgwHTRxB0w)。
+**[AI 投研家园](https://ai.researches.cn)**：对话式投研 Agent，查数据、找 Skill、建 Skill；[公众号](https://timyefi.github.io/wechat.html)写观点、方法与进展，署名「国投证券叶青大模型观点」。网站与公众号同名、配套。微信搜索「AI 投研家园」关注，或扫码查看 [公众号入口](https://timyefi.github.io/wechat.html)。最新一篇：[《国投证券叶青大模型观点：大模型距离现实世界尚有距离》](https://mp.weixin.qq.com/s/1QY1ifW9mJA8NgwHTRxB0w)。
 
 ---
 
