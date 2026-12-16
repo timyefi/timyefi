@@ -64,7 +64,7 @@
 
 <p><a href="https://timyefi.github.io/wechat.html"><img src="https://timyefi.github.io/assets/wechat-qr.png" width="120" alt="AI 投研家园 公众号二维码"></a></p>
 
-**[AI 投研家园](https://ai.researches.cn)**：对话式投研 Agent，查数据、找 Skill、建 Skill；[公众号](https://timyefi.github.io/wechat.html)写观点、方法与进展，署名「国投证券叶青大模型观点」。网站与公众号同名、配套。微信搜索「AI 投研家园」关注，或扫码查看 [公众号入口](https://timyefi.github.io/wechat.html)。最新一篇：[《国投证券叶青大模型观点：大模型距离现实世界尚有距离》](https://mp.weixin.qq.com/s/1QY1ifW9mJA8NgwHTRxB0w)。
+**[AI 投研家园](https://ai.researches.cn)**：全市场最大的金融投研 Skill 仓库（526 个体系内 Skill），对话式投研 Agent，查数据、找 Skill、建 Skill；[公众号](https://timyefi.github.io/wechat.html)写观点、方法与进展，署名「国投证券叶青大模型观点」。网站与公众号同名、配套。微信搜索「AI 投研家园」关注，或扫码查看 [公众号入口](https://timyefi.github.io/wechat.html)。最新一篇：[《国投证券叶青大模型观点：大模型距离现实世界尚有距离》](https://mp.weixin.qq.com/s/1QY1ifW9mJA8NgwHTRxB0w)。
 
 ---
 
