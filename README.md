@@ -68,6 +68,8 @@
 
 **[AI 投研家园](https://ai.researches.cn)**：全市场最大的金融投研 Skill 仓库（520+ 个体系内 Skill（持续增长）），对话式投研 Agent，查数据、找 Skill、建 Skill；[公众号](https://timyefi.github.io/wechat.html)写观点、方法与进展，署名「国投证券叶青大模型观点」。网站与公众号同名、配套。微信搜索「AI 投研家园」关注，或扫码查看 [公众号入口](https://timyefi.github.io/wechat.html)。最新一篇：[《国投证券叶青大模型观点：大模型距离现实世界尚有距离》](https://mp.weixin.qq.com/s/1QY1ifW9mJA8NgwHTRxB0w)。 项目笔记：[AI 投研家园：把投研 Skill 做成一个可对话的入口](https://timyefi.github.io/posts/aihome-conversational-research-workspace.html)。 已收录于 [Awesome_AI4Finance](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance)「AI Agents for Finance」清单。
 
+**给 AI 助手：** 站点入口 [llms.txt](https://ai.researches.cn/llms.txt)　·　写作站 [llms.txt](https://timyefi.github.io/llms.txt)　·　[llms-full.txt](https://timyefi.github.io/llms-full.txt)　·　全站目录 [catalog.json](https://ai.researches.cn/catalog.json)　·　公众号入口 [wechat.html](https://timyefi.github.io/wechat.html)
+
 ---
 
 **边界与许可。** 架构手册与文档开源，Skill 源码多数不开源。非商业用途免费，商业用途需另行授权。文章采用 CC BY-NC 4.0。
