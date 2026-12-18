@@ -4,7 +4,7 @@
 
 ### 最新文章
 
-- [国投证券叶青大模型观点：大模型距离现实世界尚有距离](https://mp.weixin.qq.com/s/1QY1ifW9mJA8NgwHTRxB0w)　<sub>2026-12-16 · 公众号</sub>
+- [国投证券叶青大模型观点：大模型距离现实世界尚有距离](https://mp.weixin.qq.com/s/1QY1ifW9mJA8NgwHTRxB0w)　<sub>2026-12-16 · 公众号</sub> · [English brief](https://timyefi.github.io/wechat-en.html)
 - [投研 Skill 的验收清单：先看它敢不敢说「数据不足」](https://timyefi.github.io/posts/skill-acceptance-checklist.html)　<sub>2026-12-17 · 理念与方法论</sub>
 - [AI 投研家园：把投研 Skill 做成一个可对话的入口](https://timyefi.github.io/posts/aihome-conversational-research-workspace.html)　<sub>2026-12-17 · 理念与方法论</sub>
 - [暴露度不能只看行业标签](https://timyefi.github.io/posts/exposure-beyond-sector-labels.html)　<sub>2026-09-28 · 理念与方法论</sub>
